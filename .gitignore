@@ -1,0 +1,17 @@
+# Dependency directories
+node_modules/
+
+# Optional npm cache and logs
+npm-debug.log
+npm-debug.log.*
+package-lock.json
+
+# Environment Variables (keep secrets safe)
+.env
+
+# Mac/Windows system files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
